@@ -6,7 +6,7 @@
 - Kukoyi Zainab Omotola — Data Analyst
 - Nyong Asuabiat — Data Analyst
 
-**Scrum Master this week:** _(to be filled in by the team)_
+**Scrum Master this week:** Odetunde Olumide Temitope
 
 **Sprint scope:** Stock Health Assessment, Overstock & Understock Detection, Inventory Aging Analysis (with replenishment behaviour and stock value)
 
